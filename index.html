@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peñaroma · Decants</title>
+<meta name="description" content="Perfumes originales en Peñamiller, Qro.: decants de 10 ml para probar sin gastar de más y botellas completas sobre pedido. Pide por WhatsApp.">
+<meta name="theme-color" content="#0c0b0a">
+<link rel="canonical" href="https://penaroma.netlify.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Peñaroma">
+<meta property="og:locale" content="es_MX">
+<meta property="og:url" content="https://penaroma.netlify.app/">
+<meta property="og:title" content="Peñaroma · Perfumes originales en decants">
+<meta property="og:description" content="Decants de 10 ml y botellas completas sobre pedido. Entrega en la cabecera de Peñamiller. Pide por WhatsApp.">
+<meta property="og:image" content="https://penaroma.netlify.app/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Peñaroma: perfumes originales Nitro Red, Fakhar y 9PM">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="img/logo.png">
+<link rel="icon" type="image/png" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: perfumería fina de noche, con chispa juvenil de prepa.
+   IDEA: la vitrina iluminada de una perfumería.
+   PICTURE: foto de los perfumes en la portada; decant sobre su perfume en cada tarjeta.
+   COLOUR and TYPE: negro profundo, oro, acento fucsia; Cormorant Garamond + Manrope.
+   LAYOUT: portada, decants, precios, botellas, cómo pedir, nosotros, carrito lateral. */
+:root{color-scheme:dark;--bg:#0b0a0c;--bg2:#141216;--card:#1a171c;--line:#2c2730;--ink:#f4efe6;--mute:#b3aaa0;--gold:#d8b46a;--gold2:#f1d796;--pop:#ff3d8b;--ok:#7be0a8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+a{color:inherit}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(34px,4.4vw,48px)}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(44px,6vw,88px) max(5vw,16px)}
+.lead{color:var(--mute);max-width:60ch;margin:12px 0 0}
+button,.btn{font:inherit;font-weight:700;min-height:44px;border-radius:999px;border:0;cursor:pointer;padding:0 22px;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid var(--pop);outline-offset:3px}
+.gold{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1b1408}
+.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.pop{background:var(--pop);color:#fff}
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(11,10,12,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px)}
+.logo{font-family:"Cormorant Garamond",serif;font-size:28px;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:12px;line-height:1}
+.logo img{height:36px;width:auto;filter:drop-shadow(0 0 12px #d8b46a40)}
+.logo span{padding-left:12px;border-left:1px solid #d8b46a40}
+.logo b{color:var(--gold)}
+.links{display:flex;gap:18px;margin-left:auto}
+.links a{text-decoration:none;color:var(--mute);font-size:15px;white-space:nowrap}.links a:hover{color:var(--ink)}
+.badge{background:var(--pop);color:#fff;border-radius:999px;font-size:13px;min-width:22px;height:22px;display:inline-grid;place-items:center;padding:0 6px}
+/* portada */
+.hero{position:relative;background:radial-gradient(70% 90% at 72% 0%,#3a2a14 0%,#17120c 38%,var(--bg) 72%);border-bottom:1px solid var(--line);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.3fr);align-items:center;gap:24px}
+.hero h1{font-size:clamp(44px,7.5vw,92px);line-height:.98}
+.hero h1 em{font-style:italic;color:var(--gold2)}
+.hero p{font-size:17px;color:var(--mute);max-width:46ch;margin:18px 0 26px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--mute);white-space:nowrap}
+.chip b{color:var(--gold2)}
+.scene{position:relative;width:calc(100% + 4vw);margin-right:-4vw;perspective:1100px}
+.scene::before{content:"";position:absolute;inset:8% 10%;background:radial-gradient(closest-side,#d8b46a33,transparent);filter:blur(30px)}
+.tilt{position:relative;z-index:1;will-change:transform;--fx:linear-gradient(to right,transparent 0%,rgba(0,0,0,.08) 2.5%,rgba(0,0,0,.3) 5.5%,rgba(0,0,0,.6) 8.5%,rgba(0,0,0,.85) 11%,#000 13.5%,#000 86.5%,rgba(0,0,0,.85) 89%,rgba(0,0,0,.6) 91.5%,rgba(0,0,0,.3) 94.5%,rgba(0,0,0,.08) 97.5%,transparent 100%);--fy:linear-gradient(to bottom,transparent 0%,rgba(0,0,0,.08) 3%,rgba(0,0,0,.3) 7%,rgba(0,0,0,.6) 11%,rgba(0,0,0,.85) 14.5%,#000 18%,#000 70%,rgba(0,0,0,.85) 77%,rgba(0,0,0,.6) 84%,rgba(0,0,0,.3) 91%,rgba(0,0,0,.08) 96%,transparent 100%);-webkit-mask-image:var(--fx),var(--fy);-webkit-mask-composite:source-in;mask-image:var(--fx),var(--fy);mask-composite:intersect}
+.sheen{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at var(--mx,30%) var(--my,25%),#ffffff2e,transparent 45%);mix-blend-mode:soft-light}
+.scene img{width:100%;height:auto;display:block}
+/* tarjetas */
+.kind{display:inline-flex;align-items:center;font-size:14px;font-weight:700;color:var(--gold2);border:1px solid #d8b46a55;border-radius:999px;padding:5px 14px;margin-bottom:14px}
+.kind.order{color:var(--pop);border-color:#ff3d8b66}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:20px;margin-top:32px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.card .art{aspect-ratio:5/4;position:relative;overflow:hidden;background:#151316}
+.card .art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.card:hover .art img{transform:scale(1.04)}
+.card .art img.bgph{filter:blur(.6px) brightness(.85);transform:translateX(-15%) scale(1.32)}
+.card:hover .art img.bgph{transform:translateX(-15%) scale(1.36)}
+.art.out img{filter:grayscale(1);opacity:.3}
+.card .art.out img.bgph{filter:grayscale(1) brightness(.6);opacity:.45}
+.card .art.out .dec img{filter:grayscale(1) brightness(.7);opacity:.55}
+.art.out .htag{filter:grayscale(1);opacity:.45}
+.dec{position:absolute;left:72%;bottom:6%;height:80%;aspect-ratio:140/714;z-index:2}
+.card .art .dec img{position:static;width:100%;height:100%;object-fit:contain;transform:none;filter:drop-shadow(0 0 1px #f1d79699) drop-shadow(-6px 0 14px #f1d79633) drop-shadow(0 18px 18px #000)}
+.dec::after{content:"";position:absolute;left:-40%;right:-40%;bottom:-4%;height:8%;background:radial-gradient(closest-side,#000c,transparent);z-index:-1}
+.htag{position:absolute;top:26%;right:calc(100% + 26px);transform:rotate(-7deg);transform-origin:right center;background:linear-gradient(160deg,var(--gold2),var(--gold) 55%,#9c7a37);color:#1b1408;font-family:"Cormorant Garamond",serif;font-weight:600;font-size:20px;line-height:1;padding:8px 12px 9px;border-radius:4px;white-space:nowrap;box-shadow:0 8px 16px #000a;text-align:center}
+.htag small{display:block;font-family:Manrope,sans-serif;font-size:10px;font-weight:800;margin-bottom:3px;opacity:.75}
+.htag::before{content:"";position:absolute;left:100%;top:50%;width:30px;height:1.5px;background:linear-gradient(90deg,var(--gold),#f1d796);transform:rotate(-14deg);transform-origin:left center}
+.htag::after{content:"";position:absolute;right:6px;top:50%;width:5px;height:5px;margin-top:-2.5px;border-radius:50%;background:#1b1408}
+.art .size{position:absolute;left:14px;bottom:14px;background:#0b0a0ccc;color:var(--gold2);font-size:13px;font-weight:700;border-radius:999px;padding:4px 12px;border:1px solid #d8b46a55;z-index:3}
+.soldtag{position:absolute;top:14px;left:14px;background:var(--pop);color:#fff;font-weight:800;font-size:13px;border-radius:999px;padding:5px 12px;z-index:3}
+.soldtag.order{background:var(--gold);color:#1b1408}
+.card .body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.brand{color:var(--gold);font-size:14px;font-weight:700}
+.card h3{font-size:32px}
+.fam{font-size:13px;color:var(--mute);margin-top:-4px}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.card p.small{font-size:13px}
+.tags{display:flex;gap:8px;flex-wrap:wrap}
+.tag{font-size:13px;padding:3px 10px;border-radius:999px;background:#ffffff0d}
+.notes{border:1px solid var(--line);border-radius:14px;padding:0 14px;background:#ffffff05}
+.notes summary{min-height:44px;display:flex;align-items:center;justify-content:space-between;font-size:15px;font-weight:700;color:var(--gold2);list-style:none;cursor:pointer}
+.notes summary::-webkit-details-marker{display:none}
+.notes summary::after{content:"+";font-size:22px;font-weight:400;transition:transform .2s}
+.notes[open] summary::after{transform:rotate(45deg)}
+.notes dl{margin:0 0 12px;display:grid;gap:10px}
+.notes dl div{display:grid;grid-template-columns:68px minmax(0,1fr);gap:10px;align-items:baseline}
+.notes dt{font-size:12px;font-weight:800;color:var(--gold)}
+.notes dd{margin:0;font-size:14px;line-height:1.45}
+.buy{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding-top:10px;flex-wrap:wrap}
+.price{font-size:24px;font-weight:800;white-space:nowrap}
+.price small{font-size:13px;color:var(--mute);font-weight:500}
+.soon{color:var(--gold2);font-weight:700;font-size:15px;border:1px solid #d8b46a66;border-radius:999px;padding:9px 14px}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px}
+.qty button{background:transparent;color:var(--ink);padding:0;width:44px;font-size:20px}
+.qty span{min-width:26px;text-align:center;font-weight:800}
+.disc{display:flex;gap:10px;align-items:flex-start;margin:18px 0 0;font-size:13px;line-height:1.5;color:var(--mute);max-width:80ch}
+.disc span{flex:none;width:18px;height:18px;border-radius:50%;border:1px solid var(--mute);display:grid;place-items:center;font-size:11px;font-weight:800;font-family:Georgia,serif;font-style:italic;margin-top:1px}
+/* precios */
+.prices{background:var(--bg2);border-block:1px solid var(--line)}
+.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:28px}
+.tier{border:1px solid var(--line);border-radius:22px;padding:24px;background:var(--card);position:relative}
+.tier.best{border-color:var(--gold);background:linear-gradient(180deg,#2a2115,var(--card))}
+.tier .n{font-family:"Cormorant Garamond",serif;font-size:40px;line-height:1;color:var(--gold2)}
+.tier .amt{font-size:28px;font-weight:800;margin-top:8px;white-space:nowrap}
+.tier p{color:var(--mute);margin:6px 0 0}
+.flag{position:absolute;top:18px;right:18px;background:var(--pop);color:#fff;font-size:13px;font-weight:800;border-radius:999px;padding:4px 12px}
+/* pasos */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:24px;margin-top:28px}
+.step{border-top:1px solid var(--gold);padding-top:16px}
+.step h3{font-size:26px}
+.step p{color:var(--mute);margin:8px 0 0}
+/* nosotros */
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.quote{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(26px,3vw,36px);line-height:1.2;color:var(--gold2);border-left:2px solid var(--pop);padding-left:20px}
+.faq details{border-bottom:1px solid var(--line);padding:6px 0}
+.faq summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+.faq details p{color:var(--mute);margin:0 0 10px}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+footer .wrap{display:flex;gap:12px 16px;justify-content:space-between;flex-wrap:wrap}
+footer a{color:var(--gold2);font-weight:700}
+/* carrito */
+.scrim{position:fixed;inset:0;background:#000a;opacity:0;pointer-events:none;transition:opacity .25s;z-index:30;touch-action:none}
+.drawer{position:fixed;top:0;right:0;height:100%;height:100dvh;width:min(440px,100%);background:var(--bg2);border-left:1px solid var(--line);z-index:31;transform:translateX(100%);transition:transform .3s ease;display:flex;flex-direction:column;overscroll-behavior:contain}
+html:has(body.open),body.open{overflow:hidden}
+.open .scrim{opacity:1;pointer-events:auto}.open .drawer{transform:none}
+.dh{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;border-bottom:1px solid var(--line)}
+.dh h2{font-size:30px}
+.db{padding:8px 20px 16px;overflow-y:auto;flex:1;overscroll-behavior:contain}
+.grp{font-size:13px;font-weight:800;color:var(--gold2);padding:12px 0 2px}
+.line{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.line b{display:block;line-height:1.3}.line small{color:var(--mute)}
+.th{width:40px;height:52px;object-fit:cover;border-radius:8px}
+.th.dth{object-fit:contain;background:var(--card)}
+.empty{text-align:center;color:var(--mute);padding:36px 0}
+.sum{border-top:1px solid var(--line);padding:14px 20px max(16px,env(safe-area-inset-bottom));display:grid;gap:8px}
+.row{display:flex;justify-content:space-between;gap:12px}
+.row.tot{font-size:22px;font-weight:800}
+.save{color:var(--ok);font-size:14px}
+.hint{font-size:14px;color:var(--gold2);background:#d8b46a14;border:1px solid #d8b46a40;border-radius:12px;padding:8px 12px}
+label{display:block;font-size:14px;color:var(--mute);margin:12px 0 4px}
+input,select,textarea{width:100%;font:16px Manrope,sans-serif;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:10px 12px;min-height:44px}
+textarea{min-height:64px;resize:vertical}
+.wa{background:#25d366;color:#06240f;width:100%}
+.wa[aria-disabled=true]{opacity:.45;pointer-events:none}
+.note{font-size:13px;color:var(--mute);text-align:center;margin:0}
+.toast{visibility:hidden;position:fixed;left:50%;bottom:22px;transform:translate(-50%,140px);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;font-weight:700;z-index:40;transition:transform .3s;white-space:nowrap}
+.toast.show{visibility:visible;transform:translate(-50%,0)}
+@media(max-width:820px){.hero .wrap,.about .wrap{grid-template-columns:minmax(0,1fr)}.scene{width:calc(100% + 8vw);margin:0 -4vw}.about .wrap{gap:28px}}
+@media(max-width:600px){
+  html{scroll-padding-top:112px}
+  nav .wrap{flex-wrap:wrap;row-gap:4px;padding-bottom:0}
+  .cartbtn{margin-left:auto;padding:0 16px}
+  .logo{font-size:26px;gap:10px}.logo img{height:32px}.logo span{padding-left:10px}
+  .links{order:3;width:100%;margin:0 -16px;padding:2px 16px 10px;overflow-x:auto;scrollbar-width:none;gap:20px;-webkit-mask-image:linear-gradient(to right,#000 82%,transparent);mask-image:linear-gradient(to right,#000 82%,transparent)}
+  .links::-webkit-scrollbar{display:none}
+  .links a{font-size:14px;min-height:32px;display:inline-flex;align-items:center;flex:none}
+  .drawer{overflow-y:auto}
+  .db{flex:none;overflow:visible}
+  .dh{position:sticky;top:0;background:var(--bg2);z-index:2}
+  .hero .wrap{gap:4px}
+  .hero p{font-size:16px;margin:14px 0 20px}
+  .cta .btn{flex:1 1 auto}
+  .chip{font-size:13px;padding:5px 12px}
+  .card h3{font-size:28px}
+  .card .body{padding:18px}
+  .htag{font-size:16px;padding:6px 10px 7px;right:calc(100% + 20px)}
+  .htag small{font-size:9px}
+  .tier{padding:20px}
+  .flag{top:14px;right:14px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="logo" href="#inicio" aria-label="Peñaroma, inicio"><img src="img/logo.png" alt="" width="87" height="128"><span>Peñ<b>aroma</b></span></a>
+  <div class="links"><a href="#catalogo">Decants</a><a href="#precios">Precios</a><a href="#botellas">Botellas completas</a><a href="#pedir">Cómo pedir</a><a href="#nosotros">Nosotros</a></div>
+  <button class="gold cartbtn" id="openCart" aria-label="Abrir carrito">Carrito <span class="badge" id="badge">0</span></button>
+</div></nav>
+
+<header class="hero band" id="inicio"><div class="wrap">
+  <div>
+    <h1>Perfumes de diseñador, <em>a tu medida</em></h1>
+    <p><b style="color:var(--ink)">Decants de 10 ml</b> para probar perfumes originales sin gastar de más, y <b style="color:var(--ink)">botellas completas</b> sobre pedido para cuando ya encontraste tu favorito.</p>
+    <div class="cta"><a class="btn gold" href="#catalogo">Ver decants</a><a class="btn ghost" href="#botellas">Ver botellas completas</a></div>
+    <div class="chips"><span class="chip"><b>Decants:</b> 5 % menos en 2 o más</span><span class="chip"><b>Botellas:</b> sobre pedido</span><span class="chip">Entrega en la cabecera de Peñamiller</span></div>
+  </div>
+  <div class="scene">
+    <div class="tilt"><img src="hero.jpg" alt="Perfumes Dumont Nitro Red, Lattafa Fakhar Black y Afnan 9PM" width="1500" height="1284" fetchpriority="high"><span class="sheen"></span></div>
+  </div>
+</div></header>
+
+<section class="band" id="catalogo"><div class="wrap">
+  <span class="kind">Decants · listos para entrega</span>
+  <h2>Decants de 10 ml</h2>
+  <p class="lead">Una porción del perfume original en un atomizador de viaje de 10 ml: rinde más de 150 atomizaciones y cabe en la mochila. Llevando 2 o más decants tienes 5 % de descuento.</p>
+  <div class="grid" id="grid"></div>
+  <p class="disc"><span aria-hidden="true">i</span>Imágenes de referencia. La botella de fondo solo muestra el perfume original del que se envasa tu decant: recibes únicamente un atomizador con 10 ml de ese perfume. El color y el diseño del atomizador pueden variar.</p>
+</div></section>
+
+<section class="band prices" id="precios"><div class="wrap">
+  <span class="kind">Promoción de decants</span>
+  <h2>Precios de decants</h2>
+  <p class="lead">Cada decant tiene el precio de su perfume. Si llevas 2 o más decants, aunque sean de perfumes distintos, te descontamos 5 % del total de tus decants. El carrito lo calcula solo.</p>
+  <div class="tiers">
+    <div class="tier"><div class="n">1 decant</div><div class="amt">Precio normal</div><p>Pagas el precio del decant de 10 ml que elijas.</p></div>
+    <div class="tier best"><span class="flag">Promoción</span><div class="n">2 o más</div><div class="amt">5 % menos</div><p>Sobre el total de tus decants, combinando cualquier perfume.</p></div>
+    <div class="tier"><div class="n">Ejemplo</div><div class="amt">$228</div><p>Dos decants de $120 suman $240. Con el 5 % de descuento pagas $228.</p></div>
+  </div>
+  <p class="lead" style="margin-top:20px">Las botellas completas tienen precio fijo y no entran en esta promoción.</p>
+</div></section>
+
+<section class="band" id="botellas"><div class="wrap">
+  <span class="kind order">Botellas completas · sobre pedido</span>
+  <h2>Botellas completas</h2>
+  <p class="lead">El perfume original en su botella completa, en la presentación que indica cada tarjeta. No las tenemos en existencia: cuando confirmas tu compra la pedimos para ti y te avisamos por WhatsApp cuándo llega. Precio fijo, sin promoción.</p>
+  <div class="grid" id="bgrid"></div>
+  <p class="disc"><span aria-hidden="true">i</span>Imágenes de referencia. La presentación y la caja pueden variar según el lote del proveedor.</p>
+</div></section>
+
+<section class="band prices" id="pedir"><div class="wrap">
+  <h2>Cómo pedir</h2>
+  <div class="steps">
+    <div class="step"><h3>Elige decants o botellas</h3><p>Agrega al carrito los decants y las botellas completas que quieras. El descuento de decants se calcula solo.</p></div>
+    <div class="step"><h3>Envía por WhatsApp</h3><p>Escribe tu nombre y dónde lo recoges. Tu pedido llega armado a nuestro WhatsApp.</p></div>
+    <div class="step"><h3>Recibe tu pedido</h3><p>Los decants te los entregamos en la cabecera de Peñamiller y pagas al recibir. Las botellas completas las pedimos al confirmar y te avisamos cuándo llegan.</p></div>
+  </div>
+</div></section>
+
+<section class="band about" id="nosotros"><div class="wrap">
+  <div>
+    <h2>Peñamiller + aroma</h2>
+    <p class="lead">Peñaroma nace en Peñamiller, Querétaro, para acercarte perfumes de diseñador: decants para probarlos sin gastar de más, envasados a mano y con cuidado, y botellas completas sobre pedido para cuando ya encontraste tu favorito.</p>
+    <p class="quote" style="margin-top:24px">Un buen perfume se recuerda antes que tu nombre.</p>
+  </div>
+  <div class="faq">
+    <details open><summary>¿Qué diferencia hay entre un decant y una botella completa?</summary><p>El decant es una porción de 10 ml del perfume en un atomizador de viaje y lo tenemos listo para entrega. La botella completa es el perfume original en la presentación que indica cada producto y se maneja sobre pedido.</p></details>
+    <details><summary>¿Los perfumes son originales?</summary><p>Sí. Los decants se envasan directo de la botella original y las botellas completas son originales.</p></details>
+    <details><summary>¿Cuánto rinde un decant de 10 ml?</summary><p>Rinde más de 150 atomizaciones.</p></details>
+    <details><summary>¿Puedo mezclar perfumes en la promoción?</summary><p>Claro. El 5 % de descuento aplica con cualquier combinación de 2 o más decants. Las botellas completas no entran en la promoción.</p></details>
+    <details><summary>¿Cuánto tarda una botella completa?</summary><p>La pedimos en cuanto confirmas tu compra y te avisamos por WhatsApp cuándo llega.</p></details>
+    <details><summary>¿Dónde entregan?</summary><p>Solo entregamos en la cabecera municipal de Peñamiller: en el centro o en otro punto dentro de la cabecera que nos indiques en las notas.</p></details>
+  </div>
+</div></section>
+
+<footer class="band" style="padding-block:28px"><div class="wrap">
+  <span><b style="color:var(--ink)">Peñaroma</b> · Decants y botellas completas · Peñamiller, Qro.</span>
+  <span>WhatsApp: <a id="waText" href="https://wa.me/526634922101" target="_blank" rel="noopener">663 492 2101</a></span>
+</div></footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Carrito" aria-hidden="true">
+  <div class="dh"><h2>Tu pedido</h2><button class="ghost" id="closeCart" aria-label="Cerrar carrito">Cerrar</button></div>
+  <div class="db">
+    <div id="lines"></div>
+    <form id="form" autocomplete="on">
+      <label for="fName">Tu nombre</label><input id="fName" name="name" placeholder="Ej. Carlos Ramírez" required>
+      <label for="fPlace">Entrega</label>
+      <select id="fPlace"><option>Centro de Peñamiller</option><option>Otro punto dentro de la cabecera municipal (indicar en las notas)</option></select>
+      <label for="fNote">Notas (opcional)</label><textarea id="fNote" placeholder="Horario y punto de entrega dentro de la cabecera…"></textarea>
+    </form>
+  </div>
+  <div class="sum">
+    <div class="row" id="dRow"><span>Decants</span><span id="sub">$0</span></div>
+    <div class="row save" id="saveRow" hidden><span>Descuento 5 % en decants</span><span id="save">−$0</span></div>
+    <div class="row" id="bRow" hidden><span>Botellas completas</span><span id="bsub">$0</span></div>
+    <div class="row tot"><span>Total</span><span id="tot">$0</span></div>
+    <div class="hint" id="hint" hidden></div>
+    <a class="btn wa" id="send" href="#" target="_blank" rel="noopener" aria-disabled="true">Enviar pedido por WhatsApp</a>
+    <button class="ghost" id="copy" type="button">Copiar mensaje del pedido</button>
+    <p class="note">Se abre WhatsApp con tu pedido listo; solo presiona enviar.</p>
+  </div>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const WHATSAPP = "526634922101"; // 52 + 10 dígitos
+const DISC = 0.05; // 5 % de descuento al llevar 2 o más decants
+// Decants: soldOut:true lo marca como agotado
+const products = [
+  {id:"9pm", soldOut:true, img:"img/9pm.jpg", price:120, brand:"Afnan", name:"9PM", family:"Ámbar vainilla", desc:"Arranca frutal y especiado y seca cremoso, cálido y envolvente. Deja estela: ideal para fiestas, citas y noches frías.", tags:["Dulce","Nocturno","Intenso"], notes:["Manzana, canela, lavanda silvestre, bergamota","Azahar del naranjo, lirio de los valles","Vainilla, haba tonka, ámbar, pachulí"]},
+  {id:"nitro", img:"img/nitro.jpg", price:120, brand:"Dumont", name:"Nitro Red", family:"Aromática frutal", desc:"Fresco, jugoso y juvenil: sandía con toques acuáticos y ambarados. Ideal para el calor, el día y salidas casuales.", tags:["Frutal","Fresco","De día"], notes:["Manzana, lavanda, bergamota","Sandía, cedro, cálamo aromático","Ámbar, sándalo, pachulí"]},
+  {id:"fakhar", img:"img/fakhar.jpg", price:120, brand:"Lattafa", name:"Fakhar Black", family:"Ámbar aromática", desc:"Limpio, moderno y versátil: salida fresca y algo picante, corazón herbal y fondo amaderado. Va en la escuela, la oficina o un evento.", tags:["Limpio","Versátil","Todo el día"], notes:["Manzana, bergamota, jengibre","Lavanda, salvia, bayas de enebro, geranio","Haba tonka, amberwood, cedro, vetiver"]}
+];
+// Botellas completas (sobre pedido). Si el perfume también es decant, toma su descripción de arriba.
+const bottles = [
+  {id:"b-fakhar", img:"img/fakhar.jpg", size:"100 ml", price:630, brand:"Lattafa", name:"Fakhar Black"},
+  {id:"b-nitro", img:"img/nitro.jpg", size:"100 ml", price:818, brand:"Dumont", name:"Nitro Red"},
+  {id:"b-9pm", img:"img/9pm.jpg", size:"100 ml", price:814, brand:"Afnan", name:"9PM"},
+  {id:"b-cdn", img:"img/cdn.jpg", size:"105 ml", price:837, brand:"Armaf", name:"Club de Nuit Intense Man", desc:"Abre cítrico y frutal con limón y piña, pasa a un corazón ahumado de abedul y seca cálido, limpio y masculino. Estela potente, para todo el año, de día o de noche.", tags:["Cítrico","Ahumado","Potente"], notes:["Limón, piña, bergamota, grosella negra, manzana","Abedul, jazmín, rosa","Almizcle, ámbar gris, pachulí, vainilla"]},
+  {id:"b-khamrah", img:"img/khamrah.jpg", size:"100 ml", price:855, brand:"Lattafa", name:"Khamrah", family:"Aromática especiada", desc:"Unisex, cálido y licoroso: abre con canela, se vuelve dulce y cremoso como un postre de dátiles y praliné, y seca denso con vainilla, resinas y maderas. Estela potente para noches, otoño e invierno.", tags:["Unisex","Gourmand","Nocturno"], notes:["Canela, nuez moscada, bergamota","Dátiles, praliné, nardos, mahonial","Vainilla, haba tonka, benjuí, mirra, amberwood, akigalawood"]}
+].map(b => ({...b, bottle:true}));
+
+const $ = s => document.querySelector(s);
+const all = () => products.concat(bottles);
+const det = p => p.notes ? p : (products.find(x => x.name === p.name) || {});
+const money = n => "$" + Math.round(n).toLocaleString("es-MX", {maximumFractionDigits:0});
+let cart = {};
+try { cart = JSON.parse(localStorage.getItem("penaroma-cart")) || {}; } catch(e) { cart = {}; }
+const ids = new Set(all().filter(p => !p.soldOut).map(p => p.id));
+Object.keys(cart).forEach(k => { if (!ids.has(k)) delete cart[k]; });
+const save = () => { try { localStorage.setItem("penaroma-cart", JSON.stringify(cart)); } catch(e) {} };
+const count = () => Object.values(cart).reduce((a,b)=>a+b,0);
+const dcount = () => products.reduce((a,p)=>a+(cart[p.id]||0),0);
+const dsub = () => products.reduce((a,p)=>a+(cart[p.id]||0)*p.price,0);
+const bsub = () => bottles.reduce((a,p)=>a+(cart[p.id]||0)*p.price,0);
+const subtotal = () => dsub() + bsub();
+const total = () => (dcount() >= 2 ? Math.round(dsub()*(1-DISC)) : dsub()) + bsub();
+
+const qtyCtl = p => `<span class="qty"><button data-dec="${p.id}" aria-label="Quitar uno">−</button><span>${cart[p.id]}</span><button data-inc="${p.id}" aria-label="Agregar uno">+</button></span>`;
+const info = d => `
+      ${d.family ? `<span class="fam">Familia ${d.family.toLowerCase()}</span>` : ""}
+      ${d.desc ? `<p>${d.desc}</p>` : ""}
+      ${d.tags ? `<div class="tags">${d.tags.map(t=>`<span class="tag">${t}</span>`).join("")}</div>` : ""}
+      ${d.notes ? `<details class="notes"><summary>Notas olfativas</summary><dl>${["Salida","Corazón","Fondo"].map((k,i)=>`<div><dt>${k}</dt><dd>${d.notes[i]}</dd></div>`).join("")}</dl></details>` : ""}`;
+
+function renderGrid(){
+  const openNotes = [...document.querySelectorAll(".notes[open]")].map(d => d.closest("article").id).filter(Boolean);
+  $("#grid").innerHTML = products.map(p => `
+  <article class="card" id="p-${p.id}">
+    <div class="art decant${p.soldOut?' out':''}"><img class="bgph" src="${p.img}" alt="" loading="lazy" decoding="async"><div class="dec"><img src="img/decant.png" alt="Decant de 10 ml de ${p.brand} ${p.name}" loading="lazy"><span class="htag"><small>${p.brand}</small>${p.name}</span></div><span class="size">Decant de 10 ml</span>${p.soldOut?'<span class="soldtag">Agotado</span>':''}</div>
+    <div class="body">
+      <span class="brand">${p.brand} · Decant 10 ml</span><h3>${p.name}</h3>${info(p)}
+      <div class="buy">
+        <span class="price">${money(p.price)} <small>/ 10 ml</small></span>
+        ${p.soldOut ? `<span class="soon">Muy pronto disponible</span>` : cart[p.id] ? qtyCtl(p) : `<button class="pop" data-inc="${p.id}">Agregar decant</button>`}
+      </div>
+    </div>
+  </article>`).join("");
+  $("#bgrid").innerHTML = bottles.map(p => `
+  <article class="card" id="p-${p.id}">
+    <div class="art"><img src="${p.img}" alt="Botella ${p.brand} ${p.name}" loading="lazy" decoding="async"><span class="size">Botella de ${p.size}</span><span class="soldtag order">Sobre pedido</span></div>
+    <div class="body">
+      <span class="brand">${p.brand} · Botella completa ${p.size}</span><h3>${p.name}</h3>${info(det(p))}
+      <p class="small">Perfume original, presentación de ${p.size}. Lo pedimos en cuanto confirmas tu compra.</p>
+      <div class="buy">
+        <span class="price">${money(p.price)} <small>/ ${p.size}</small></span>
+        ${cart[p.id] ? qtyCtl(p) : `<button class="pop" data-inc="${p.id}">Pedir botella</button>`}
+      </div>
+    </div>
+  </article>`).join("");
+  openNotes.forEach(id => { const d = document.querySelector("#" + id + " .notes"); if (d) d.open = true; });
+}
+
+function message(){
+  const n = count();
+  const items = all().filter(p=>cart[p.id]).map(p=>`• ${cart[p.id]} × ${p.brand} ${p.name} ${p.bottle ? `botella ${p.size} (sobre pedido)` : "decant 10 ml"}`).join("\n");
+  const name = $("#fName").value.trim(), note = $("#fNote").value.trim();
+  return `¡Hola Peñaroma! Quiero hacer un pedido:\n${items}\n\nTotal: ${money(total())}${dcount()>=2?" (con 5 % de descuento en decants)":""} (${n} artículo${n>1?"s":""})\nNombre: ${name || "—"}\nEntrega: ${$("#fPlace").value}${note ? "\nNotas: " + note : ""}`;
+}
+
+function renderCart(){
+  const n = count(), sub = subtotal(), t = total();
+  $("#badge").textContent = n;
+  $("#lines").innerHTML = n ? all().filter(p=>cart[p.id]).map((p,i,arr)=>`${i===0 || arr[i-1].bottle !== p.bottle ? `<div class="grp">${p.bottle ? "Botellas completas · sobre pedido" : "Decants de 10 ml"}</div>` : ""}
+    <div class="line"><img class="th${p.bottle ? "" : " dth"}" src="${p.bottle ? p.img : "img/decant.png"}" alt=""><div><b>${p.brand} ${p.name}</b><small>${p.bottle ? `Botella ${p.size} · sobre pedido` : "Decant 10 ml"} · ${money(p.price)} c/u</small></div>${qtyCtl(p)}</div>`).join("")
+    : `<div class="empty">Tu carrito está vacío.<br>Elige un perfume para empezar.</div>`;
+  $("#sub").textContent = money(dsub());
+  $("#dRow").hidden = dcount() === 0 && bsub() > 0;
+  $("#bRow").hidden = bsub() === 0;
+  $("#bsub").textContent = money(bsub());
+  $("#saveRow").hidden = sub === t;
+  $("#save").textContent = "−" + money(sub - t);
+  $("#tot").textContent = money(t);
+  const h = $("#hint");
+  h.hidden = dcount() !== 1;
+  h.textContent = "Agrega otro decant y te descontamos 5 % en tus decants.";
+  const ready = n > 0 && $("#fName").value.trim();
+  const s = $("#send");
+  s.setAttribute("aria-disabled", ready ? "false" : "true");
+  s.href = ready ? `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(message())}` : "#";
+  s.textContent = n === 0 ? "Agrega un perfume primero" : ready ? "Enviar pedido por WhatsApp" : "Escribe tu nombre para enviar";
+}
+
+const toast = t => { const el=$("#toast"); el.textContent=t; el.classList.add("show"); clearTimeout(toast.h); toast.h=setTimeout(()=>el.classList.remove("show"),1800); };
+const openCart = o => { document.body.style.paddingRight = o ? (innerWidth - document.documentElement.clientWidth) + "px" : ""; document.body.classList.toggle("open", o); $("#drawer").setAttribute("aria-hidden", o ? "false" : "true"); };
+function update(){ save(); renderGrid(); renderCart(); }
+
+document.addEventListener("click", e => {
+  const inc = e.target.closest("[data-inc]"), dec = e.target.closest("[data-dec]");
+  if (inc){ const id=inc.dataset.inc; if (products.find(p=>p.id===id)?.soldOut) return; cart[id]=(cart[id]||0)+1; update(); if(cart[id]===1 && !inc.closest(".drawer")) toast("Agregado al carrito"); }
+  if (dec){ const id=dec.dataset.dec; cart[id]=(cart[id]||0)-1; if(cart[id]<=0) delete cart[id]; update(); }
+});
+$("#openCart").addEventListener("click", ()=>openCart(true));
+$("#closeCart").addEventListener("click", ()=>openCart(false));
+$("#scrim").addEventListener("click", ()=>openCart(false));
+document.addEventListener("keydown", e => { if (e.key === "Escape") openCart(false); });
+["#fName","#fPlace","#fNote"].forEach(s => $(s).addEventListener("input", renderCart));
+$("#form").addEventListener("submit", e => e.preventDefault());
+$("#copy").addEventListener("click", async () => {
+  if (!count()) { toast("Tu carrito está vacío"); return; }
+  try { await navigator.clipboard.writeText(message()); toast("Mensaje copiado"); } catch(e) { toast("No se pudo copiar"); }
+});
+const hero = $(".hero"), tilt = $(".tilt");
+if (tilt && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  let ticking = false;
+  const onScroll = () => {
+    const r = hero.getBoundingClientRect();
+    const p = Math.max(0, Math.min(1, -r.top / Math.max(1, r.height)));
+    tilt.style.transform = `translateY(${p*60}px) rotateX(${p*14}deg) rotateY(${-6 + p*12}deg) scale(${1.02 - p*0.06})`;
+    tilt.style.setProperty("--mx", (20 + p*70) + "%");
+    tilt.style.setProperty("--my", (20 + p*50) + "%");
+    ticking = false;
+  };
+  addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, {passive:true});
+  onScroll();
+}
+update();
+}
+</script>
+</body>
+</html>
