@@ -6,14 +6,14 @@
 <title>Peñaroma · Decants</title>
 <meta name="description" content="Perfumes originales en Peñamiller, Qro.: decants de 10 ml para probar sin gastar de más y botellas completas sobre pedido. Pide por WhatsApp.">
 <meta name="theme-color" content="#0c0b0a">
-<link rel="canonical" href="https://lamg060900.github.io/penaroma-decants/">
+<link rel="canonical" href="https://penaroma.github.io/penaroma-decants/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Peñaroma">
 <meta property="og:locale" content="es_MX">
-<meta property="og:url" content="https://lamg060900.github.io/penaroma-decants/">
+<meta property="og:url" content="https://penaroma.github.io/penaroma-decants/">
 <meta property="og:title" content="Peñaroma · Perfumes originales en decants">
 <meta property="og:description" content="Decants de 10 ml y botellas completas sobre pedido. Entrega en la cabecera de Peñamiller. Pide por WhatsApp.">
-<meta property="og:image" content="https://lamg060900.github.io/penaroma-decants/img/share.jpg">
+<meta property="og:image" content="https://penaroma.github.io/penaroma-decants/img/share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Peñaroma: perfumes originales Nitro Red, Fakhar y 9PM">
@@ -77,7 +77,7 @@ nav .wrap{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px)}
 .card .art{aspect-ratio:5/4;position:relative;overflow:hidden;background:#151316}
 .card .art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
 .card:hover .art img{transform:scale(1.04)}
-.card .art img.bgph{filter:blur(.6px) brightness(.85);transform:translateX(-15%) scale(1.32)}
+.card .art img.bgph{transform:translateX(-15%) scale(1.32)}
 .card:hover .art img.bgph{transform:translateX(-15%) scale(1.36)}
 .art.out img{filter:grayscale(1);opacity:.3}
 .card .art.out img.bgph{filter:grayscale(1) brightness(.6);opacity:.45}
@@ -112,6 +112,8 @@ nav .wrap{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px)}
 .notes dd{margin:0;font-size:14px;line-height:1.45}
 .buy{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding-top:10px;flex-wrap:wrap}
 .price{font-size:24px;font-weight:800;white-space:nowrap}
+.price s{font-size:15px;color:var(--mute);font-weight:500;margin-left:2px}
+.off{position:absolute;top:14px;right:14px;background:var(--pop);color:#fff;font-weight:800;font-size:13px;border-radius:999px;padding:5px 12px;z-index:3}
 .price small{font-size:13px;color:var(--mute);font-weight:500}
 .soon{color:var(--gold2);font-weight:700;font-size:15px;border:1px solid #d8b46a66;border-radius:999px;padding:9px 14px}
 .qty{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px}
@@ -208,7 +210,7 @@ textarea{min-height:64px;resize:vertical}
     <h1>Perfumes de diseñador, <em>a tu medida</em></h1>
     <p><b style="color:var(--ink)">Decants de 10 ml</b> para probar perfumes originales sin gastar de más, y <b style="color:var(--ink)">botellas completas</b> sobre pedido para cuando ya encontraste tu favorito.</p>
     <div class="cta"><a class="btn gold" href="#catalogo">Ver decants</a><a class="btn ghost" href="#botellas">Ver botellas completas</a></div>
-    <div class="chips"><span class="chip"><b>Decants:</b> 5 % menos en 2 o más</span><span class="chip"><b>Botellas:</b> sobre pedido</span><span class="chip">Entrega en la cabecera de Peñamiller</span></div>
+    <div class="chips"><span class="chip"><b>Decants:</b> 5 % en 2 · 7 % en 3 o más</span><span class="chip"><b>Botellas:</b> 5 % menos, sobre pedido</span><span class="chip">Entrega en la cabecera de Peñamiller</span></div>
   </div>
   <div class="scene">
     <div class="tilt"><img src="hero.jpg" alt="Perfumes Dumont Nitro Red, Lattafa Fakhar Black y Afnan 9PM" width="1500" height="1284" fetchpriority="high"><span class="sheen"></span></div>
@@ -218,7 +220,7 @@ textarea{min-height:64px;resize:vertical}
 <section class="band" id="catalogo"><div class="wrap">
   <span class="kind">Decants · listos para entrega</span>
   <h2>Decants de 10 ml</h2>
-  <p class="lead">Una porción del perfume original en un atomizador de viaje de 10 ml: rinde más de 150 atomizaciones y cabe en la mochila. Llevando 2 o más decants tienes 5 % de descuento.</p>
+  <p class="lead">Una porción del perfume original en un atomizador de viaje de 10 ml: rinde más de 150 atomizaciones y cabe en la mochila. Llevando 2 decants tienes 5 % de descuento, y con 3 o más, 7 %.</p>
   <div class="grid" id="grid"></div>
   <p class="disc"><span aria-hidden="true">i</span>Imágenes de referencia. La botella de fondo solo muestra el perfume original del que se envasa tu decant: recibes únicamente un atomizador con 10 ml de ese perfume. El color y el diseño del atomizador pueden variar.</p>
 </div></section>
@@ -226,19 +228,19 @@ textarea{min-height:64px;resize:vertical}
 <section class="band prices" id="precios"><div class="wrap">
   <span class="kind">Promoción de decants</span>
   <h2>Precios de decants</h2>
-  <p class="lead">Cada decant tiene el precio de su perfume. Si llevas 2 o más decants, aunque sean de perfumes distintos, te descontamos 5 % del total de tus decants. El carrito lo calcula solo.</p>
+  <p class="lead">Cada decant tiene el precio de su perfume. Mientras más decants llevas, más ahorras: 5 % con 2 decants y 7 % con 3 o más, aunque sean de perfumes distintos. El descuento aplica al total de tus decants y el carrito lo calcula solo.</p>
   <div class="tiers">
     <div class="tier"><div class="n">1 decant</div><div class="amt">Precio normal</div><p>Pagas el precio del decant de 10 ml que elijas.</p></div>
-    <div class="tier best"><span class="flag">Promoción</span><div class="n">2 o más</div><div class="amt">5 % menos</div><p>Sobre el total de tus decants, combinando cualquier perfume.</p></div>
-    <div class="tier"><div class="n">Ejemplo</div><div class="amt">$228</div><p>Dos decants de $120 suman $240. Con el 5 % de descuento pagas $228.</p></div>
+    <div class="tier"><div class="n">2 decants</div><div class="amt">5 % menos</div><p>Dos decants de $120 suman $240: pagas $228.</p></div>
+    <div class="tier best"><span class="flag">Mejor precio</span><div class="n">3 o más</div><div class="amt">7 % menos</div><p>Tres decants de $120 suman $360: pagas $335.</p></div>
   </div>
-  <p class="lead" style="margin-top:20px">Las botellas completas tienen precio fijo y no entran en esta promoción.</p>
+  <p class="lead" style="margin-top:20px">Las botellas completas tienen su propio 5 % de descuento y no cuentan para la promoción de decants.</p>
 </div></section>
 
 <section class="band" id="botellas"><div class="wrap">
   <span class="kind order">Botellas completas · sobre pedido</span>
   <h2>Botellas completas</h2>
-  <p class="lead">El perfume original en su botella completa, en la presentación que indica cada tarjeta. No las tenemos en existencia: cuando confirmas tu compra la pedimos para ti y te avisamos por WhatsApp cuándo llega. Precio fijo, sin promoción.</p>
+  <p class="lead">El perfume original en su botella completa, en la presentación que indica cada tarjeta. No las tenemos en existencia: cuando confirmas tu compra la pedimos para ti y te avisamos por WhatsApp cuándo llega. Todas tienen 5 % de descuento, ya aplicado en el precio.</p>
   <div class="grid" id="bgrid"></div>
   <p class="disc"><span aria-hidden="true">i</span>Imágenes de referencia. La presentación y la caja pueden variar según el lote del proveedor.</p>
 </div></section>
@@ -246,7 +248,7 @@ textarea{min-height:64px;resize:vertical}
 <section class="band prices" id="pedir"><div class="wrap">
   <h2>Cómo pedir</h2>
   <div class="steps">
-    <div class="step"><h3>Elige decants o botellas</h3><p>Agrega al carrito los decants y las botellas completas que quieras. El descuento de decants se calcula solo.</p></div>
+    <div class="step"><h3>Elige decants o botellas</h3><p>Agrega al carrito los decants y las botellas completas que quieras. El descuento de decants (5 % o 7 %) se calcula solo.</p></div>
     <div class="step"><h3>Envía por WhatsApp</h3><p>Escribe tu nombre y dónde lo recoges. Tu pedido llega armado a nuestro WhatsApp.</p></div>
     <div class="step"><h3>Recibe tu pedido</h3><p>Los decants te los entregamos en la cabecera de Peñamiller y pagas al recibir. Las botellas completas las pedimos al confirmar y te avisamos cuándo llegan.</p></div>
   </div>
@@ -262,7 +264,7 @@ textarea{min-height:64px;resize:vertical}
     <details open><summary>¿Qué diferencia hay entre un decant y una botella completa?</summary><p>El decant es una porción de 10 ml del perfume en un atomizador de viaje y lo tenemos listo para entrega. La botella completa es el perfume original en la presentación que indica cada producto y se maneja sobre pedido.</p></details>
     <details><summary>¿Los perfumes son originales?</summary><p>Sí. Los decants se envasan directo de la botella original y las botellas completas son originales.</p></details>
     <details><summary>¿Cuánto rinde un decant de 10 ml?</summary><p>Rinde más de 150 atomizaciones.</p></details>
-    <details><summary>¿Puedo mezclar perfumes en la promoción?</summary><p>Claro. El 5 % de descuento aplica con cualquier combinación de 2 o más decants. Las botellas completas no entran en la promoción.</p></details>
+    <details><summary>¿Puedo mezclar perfumes en la promoción?</summary><p>Claro. El descuento (5 % con 2 decants y 7 % con 3 o más) aplica con cualquier combinación de perfumes. Las botellas completas tienen su propio 5 % de descuento, ya aplicado en su precio.</p></details>
     <details><summary>¿Cuánto tarda una botella completa?</summary><p>La pedimos en cuanto confirmas tu compra y te avisamos por WhatsApp cuándo llega.</p></details>
     <details><summary>¿Dónde entregan?</summary><p>Solo entregamos en la cabecera municipal de Peñamiller: en el centro o en otro punto dentro de la cabecera que nos indiques en las notas.</p></details>
   </div>
@@ -287,8 +289,8 @@ textarea{min-height:64px;resize:vertical}
   </div>
   <div class="sum">
     <div class="row" id="dRow"><span>Decants</span><span id="sub">$0</span></div>
-    <div class="row save" id="saveRow" hidden><span>Descuento 5 % en decants</span><span id="save">−$0</span></div>
-    <div class="row" id="bRow" hidden><span>Botellas completas</span><span id="bsub">$0</span></div>
+    <div class="row save" id="saveRow" hidden><span id="saveLbl">Descuento en decants</span><span id="save">−$0</span></div>
+    <div class="row" id="bRow" hidden><span>Botellas completas (−5 %)</span><span id="bsub">$0</span></div>
     <div class="row tot"><span>Total</span><span id="tot">$0</span></div>
     <div class="hint" id="hint" hidden></div>
     <a class="btn wa" id="send" href="#" target="_blank" rel="noopener" aria-disabled="true">Enviar pedido por WhatsApp</a>
@@ -301,10 +303,10 @@ textarea{min-height:64px;resize:vertical}
 <script>
 {
 const WHATSAPP = "526634922101"; // 52 + 10 dígitos
-const DISC = 0.05; // 5 % de descuento al llevar 2 o más decants
+const rate = n => n >= 3 ? 0.07 : n >= 2 ? 0.05 : 0; // 2 decants: 5 % · 3 o más: 7 %
 // Decants: soldOut:true lo marca como agotado
 const products = [
-  {id:"9pm", soldOut:true, img:"img/9pm.jpg", price:120, brand:"Afnan", name:"9PM", family:"Ámbar vainilla", desc:"Arranca frutal y especiado y seca cremoso, cálido y envolvente. Deja estela: ideal para fiestas, citas y noches frías.", tags:["Dulce","Nocturno","Intenso"], notes:["Manzana, canela, lavanda silvestre, bergamota","Azahar del naranjo, lirio de los valles","Vainilla, haba tonka, ámbar, pachulí"]},
+  {id:"9pm", img:"img/9pm.jpg", price:120, brand:"Afnan", name:"9PM", family:"Ámbar vainilla", desc:"Arranca frutal y especiado y seca cremoso, cálido y envolvente. Deja estela: ideal para fiestas, citas y noches frías.", tags:["Dulce","Nocturno","Intenso"], notes:["Manzana, canela, lavanda silvestre, bergamota","Azahar del naranjo, lirio de los valles","Vainilla, haba tonka, ámbar, pachulí"]},
   {id:"nitro", img:"img/nitro.jpg", price:120, brand:"Dumont", name:"Nitro Red", family:"Aromática frutal", desc:"Fresco, jugoso y juvenil: sandía con toques acuáticos y ambarados. Ideal para el calor, el día y salidas casuales.", tags:["Frutal","Fresco","De día"], notes:["Manzana, lavanda, bergamota","Sandía, cedro, cálamo aromático","Ámbar, sándalo, pachulí"]},
   {id:"fakhar", img:"img/fakhar.jpg", price:120, brand:"Lattafa", name:"Fakhar Black", family:"Ámbar aromática", desc:"Limpio, moderno y versátil: salida fresca y algo picante, corazón herbal y fondo amaderado. Va en la escuela, la oficina o un evento.", tags:["Limpio","Versátil","Todo el día"], notes:["Manzana, bergamota, jengibre","Lavanda, salvia, bayas de enebro, geranio","Haba tonka, amberwood, cedro, vetiver"]}
 ];
@@ -329,9 +331,11 @@ const save = () => { try { localStorage.setItem("penaroma-cart", JSON.stringify(
 const count = () => Object.values(cart).reduce((a,b)=>a+b,0);
 const dcount = () => products.reduce((a,p)=>a+(cart[p.id]||0),0);
 const dsub = () => products.reduce((a,p)=>a+(cart[p.id]||0)*p.price,0);
-const bsub = () => bottles.reduce((a,p)=>a+(cart[p.id]||0)*p.price,0);
+const BDISC = 0.05; // descuento en botellas completas
+const bprice = p => Math.ceil(Math.round(p.price*(1-BDISC)*100)/100); // redondeo hacia arriba
+const bsub = () => bottles.reduce((a,p)=>a+(cart[p.id]||0)*bprice(p),0);
 const subtotal = () => dsub() + bsub();
-const total = () => (dcount() >= 2 ? Math.round(dsub()*(1-DISC)) : dsub()) + bsub();
+const total = () => Math.round(dsub()*(1-rate(dcount()))) + bsub();
 
 const qtyCtl = p => `<span class="qty"><button data-dec="${p.id}" aria-label="Quitar uno">−</button><span>${cart[p.id]}</span><button data-inc="${p.id}" aria-label="Agregar uno">+</button></span>`;
 const info = d => `
@@ -355,12 +359,12 @@ function renderGrid(){
   </article>`).join("");
   $("#bgrid").innerHTML = bottles.map(p => `
   <article class="card" id="p-${p.id}">
-    <div class="art"><img src="${p.img}" alt="Botella ${p.brand} ${p.name}" loading="lazy" decoding="async"><span class="size">Botella de ${p.size}</span><span class="soldtag order">Sobre pedido</span></div>
+    <div class="art"><img src="${p.img}" alt="Botella ${p.brand} ${p.name}" loading="lazy" decoding="async"><span class="size">Botella de ${p.size}</span><span class="soldtag order">Sobre pedido</span><span class="off">−5 %</span></div>
     <div class="body">
       <span class="brand">${p.brand} · Botella completa ${p.size}</span><h3>${p.name}</h3>${info(det(p))}
       <p class="small">Perfume original, presentación de ${p.size}. Lo pedimos en cuanto confirmas tu compra.</p>
       <div class="buy">
-        <span class="price">${money(p.price)} <small>/ ${p.size}</small></span>
+        <span class="price">${money(bprice(p))} <s>${money(p.price)}</s> <small>/ ${p.size}</small></span>
         ${cart[p.id] ? qtyCtl(p) : `<button class="pop" data-inc="${p.id}">Pedir botella</button>`}
       </div>
     </div>
@@ -372,14 +376,14 @@ function message(){
   const n = count();
   const items = all().filter(p=>cart[p.id]).map(p=>`• ${cart[p.id]} × ${p.brand} ${p.name} ${p.bottle ? `botella ${p.size} (sobre pedido)` : "decant 10 ml"}`).join("\n");
   const name = $("#fName").value.trim(), note = $("#fNote").value.trim();
-  return `¡Hola Peñaroma! Quiero hacer un pedido:\n${items}\n\nTotal: ${money(total())}${dcount()>=2?" (con 5 % de descuento en decants)":""} (${n} artículo${n>1?"s":""})\nNombre: ${name || "—"}\nEntrega: ${$("#fPlace").value}${note ? "\nNotas: " + note : ""}`;
+  return `¡Hola Peñaroma! Quiero hacer un pedido:\n${items}\n\nTotal: ${money(total())}${rate(dcount()) ? ` (con ${Math.round(rate(dcount())*100)} % de descuento en decants)` : ""} (${n} artículo${n>1?"s":""})\nNombre: ${name || "—"}\nEntrega: ${$("#fPlace").value}${note ? "\nNotas: " + note : ""}`;
 }
 
 function renderCart(){
   const n = count(), sub = subtotal(), t = total();
   $("#badge").textContent = n;
   $("#lines").innerHTML = n ? all().filter(p=>cart[p.id]).map((p,i,arr)=>`${i===0 || arr[i-1].bottle !== p.bottle ? `<div class="grp">${p.bottle ? "Botellas completas · sobre pedido" : "Decants de 10 ml"}</div>` : ""}
-    <div class="line"><img class="th${p.bottle ? "" : " dth"}" src="${p.bottle ? p.img : "img/decant.png"}" alt=""><div><b>${p.brand} ${p.name}</b><small>${p.bottle ? `Botella ${p.size} · sobre pedido` : "Decant 10 ml"} · ${money(p.price)} c/u</small></div>${qtyCtl(p)}</div>`).join("")
+    <div class="line"><img class="th${p.bottle ? "" : " dth"}" src="${p.bottle ? p.img : "img/decant.png"}" alt=""><div><b>${p.brand} ${p.name}</b><small>${p.bottle ? `Botella ${p.size} · sobre pedido` : "Decant 10 ml"} · ${money(p.bottle ? bprice(p) : p.price)} c/u</small></div>${qtyCtl(p)}</div>`).join("")
     : `<div class="empty">Tu carrito está vacío.<br>Elige un perfume para empezar.</div>`;
   $("#sub").textContent = money(dsub());
   $("#dRow").hidden = dcount() === 0 && bsub() > 0;
@@ -389,8 +393,9 @@ function renderCart(){
   $("#save").textContent = "−" + money(sub - t);
   $("#tot").textContent = money(t);
   const h = $("#hint");
-  h.hidden = dcount() !== 1;
-  h.textContent = "Agrega otro decant y te descontamos 5 % en tus decants.";
+  $("#saveLbl").textContent = `Descuento ${Math.round(rate(dcount())*100)} % en decants`;
+  h.hidden = !(dcount() === 1 || dcount() === 2);
+  h.textContent = dcount() === 1 ? "Agrega otro decant y te descontamos 5 % en tus decants." : "Agrega un decant más y tu descuento sube a 7 %.";
   const ready = n > 0 && $("#fName").value.trim();
   const s = $("#send");
   s.setAttribute("aria-disabled", ready ? "false" : "true");
