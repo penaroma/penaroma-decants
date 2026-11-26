@@ -335,7 +335,7 @@ const BDISC = 0.05; // descuento en botellas completas
 const bprice = p => Math.ceil(Math.round(p.price*(1-BDISC)*100)/100); // redondeo hacia arriba
 const bsub = () => bottles.reduce((a,p)=>a+(cart[p.id]||0)*bprice(p),0);
 const subtotal = () => dsub() + bsub();
-const total = () => Math.round(dsub()*(1-rate(dcount()))) + bsub();
+const total = () => Math.ceil(Math.round(dsub()*(1-rate(dcount()))*100)/100) + bsub(); // descuento único sobre el total de decants, redondeado hacia arriba
 
 const qtyCtl = p => `<span class="qty"><button data-dec="${p.id}" aria-label="Quitar uno">−</button><span>${cart[p.id]}</span><button data-inc="${p.id}" aria-label="Agregar uno">+</button></span>`;
 const info = d => `
